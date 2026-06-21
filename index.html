@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>Snake Game</title>
+  <meta name="description" content="A classic Snake game built with HTML5 Canvas and vanilla JavaScript." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐍</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1><span class="emoji">🐍</span> Snake</h1>
+      <div class="scoreboard">
+        <div class="score-box">
+          <span class="label">Score</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">Best</span>
+          <span id="best-score" class="value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="board-wrap">
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-content">
+          <h2 id="overlay-title">Snake</h2>
+          <p id="overlay-message">Use arrow keys or swipe to move. Eat the food, avoid the walls and yourself!</p>
+          <button id="start-btn" class="btn">Start Game</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-info">
+      <p class="desktop-only">Move: <kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> &nbsp;|&nbsp; Pause: <kbd>Space</kbd></p>
+      <p class="mobile-only">Swipe to move &nbsp;|&nbsp; Tap pause button to pause</p>
+    </div>
+
+    <div class="action-row">
+      <button id="pause-btn" class="btn btn-secondary">Pause</button>
+      <button id="restart-btn" class="btn btn-secondary">Restart</button>
+      <select id="speed-select" class="speed-select">
+        <option value="120">Slow</option>
+        <option value="90" selected>Normal</option>
+        <option value="60">Fast</option>
+        <option value="40">Insane</option>
+      </select>
+    </div>
+
+    <!-- Mobile D-Pad -->
+    <div class="dpad" id="dpad">
+      <button class="dpad-btn dpad-up" data-dir="up" aria-label="Move up">↑</button>
+      <button class="dpad-btn dpad-left" data-dir="left" aria-label="Move left">←</button>
+      <button class="dpad-btn dpad-down" data-dir="down" aria-label="Move down">↓</button>
+      <button class="dpad-btn dpad-right" data-dir="right" aria-label="Move right">→</button>
+    </div>
+
+    <footer class="app-footer">
+      <p>Built with HTML5 Canvas &amp; vanilla JS</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

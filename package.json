@@ -1,0 +1,12 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A classic Snake game built with HTML5 Canvas and vanilla JavaScript, ready to deploy on Vercel.",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["snake", "game", "canvas", "javascript", "vercel"],
+  "license": "MIT"
+}
